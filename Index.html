@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kanha Property Gold Consultancy | Delhi & Dubai Real Estate</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['Playfair Display', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            gold: {
+              400: '#d4af37',
+              500: '#c59b27',
+              600: '#a37e1c',
+            },
+            navy: {
+              900: '#0b132b',
+              800: '#1c2541',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="font-sans bg-slate-50 text-slate-800 antialiased">
+
+  <!-- Navbar -->
+  <header class="fixed w-full top-0 z-50 bg-navy-900/95 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-gold-400 to-gold-600 flex items-center justify-center text-navy-900 font-serif font-bold text-xl shadow-lg">
+          K
+        </div>
+        <div>
+          <span class="block text-white font-serif font-bold text-lg leading-tight tracking-wide">Kanha Property Gold</span>
+          <span class="block text-gold-400 text-[11px] uppercase tracking-[0.2em]">Consultancy</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-200">
+        <a href="#home" class="hover:text-gold-400 transition">Home</a>
+        <a href="#services" class="hover:text-gold-400 transition">Services</a>
+        <a href="#properties" class="hover:text-gold-400 transition">Properties</a>
+        <a href="#offices" class="hover:text-gold-400 transition">Offices</a>
+        <a href="#contact" class="hover:text-gold-400 transition">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="tel:+919599801767" class="hidden sm:flex items-center gap-2 bg-gold-500 hover:bg-gold-600 text-navy-900 font-semibold px-4 py-2.5 rounded-lg text-sm transition shadow">
+          <i class="fa-solid fa-phone"></i> +91 95998 01767
+        </a>
+        <button id="menuBtn" class="md:hidden text-white text-2xl p-2" aria-label="Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden md:hidden bg-navy-800 border-t border-white/10 px-4 py-4 space-y-3 text-slate-200 text-sm">
+      <a href="#home" class="block hover:text-gold-400">Home</a>
+      <a href="#services" class="block hover:text-gold-400">Services</a>
+      <a href="#properties" class="block hover:text-gold-400">Properties</a>
+      <a href="#offices" class="block hover:text-gold-400">Offices</a>
+      <a href="#contact" class="block hover:text-gold-400">Contact</a>
+      <a href="tel:+919599801767" class="inline-flex items-center gap-2 bg-gold-500 text-navy-900 font-semibold px-4 py-2 rounded-lg mt-2">
+        <i class="fa-solid fa-phone"></i> Call Now
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="relative pt-32 pb-20 lg:pt-44 lg:pb-32 bg-navy-900 text-white overflow-hidden">
+    <div class="absolute inset-0 opacity-25 bg-[url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1920&q=80')] bg-cover bg-center"></div>
+    <div class="absolute inset-0 bg-gradient-to-r from-navy-900 via-navy-900/90 to-navy-900/60"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-gold-500/20 border border-gold-400/40 text-gold-400 text-xs font-semibold uppercase tracking-wider mb-6">
+          <i class="fa-solid fa-globe"></i> New Delhi &bull; Dubai Real Estate Experts
+        </div>
+        <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+          Trusted Property Solutions with <span class="text-gold-400">Kanha Property Gold Consultancy</span>
+        </h1>
+        <p class="text-slate-300 text-lg sm:text-xl leading-relaxed mb-8">
+          Residential flats, luxury villas, commercial spaces, and high-return investments in <strong>Dwarka (New Delhi)</strong> and <strong>Business Bay (Dubai)</strong>. Transparent deals, verified properties, and complete documentation support.
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <a href="https://wa.me/919599801767?text=Hello%20Kanha%20Property%20Gold%20Consultancy%2C%20I%20would%20like%20to%20enquire%20about%20a%20property." target="_blank" class="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-6 py-3.5 rounded-xl transition shadow-lg">
+            <i class="fa-brands fa-whatsapp text-xl"></i> WhatsApp Us Now
+          </a>
+          <a href="#properties" class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold px-6 py-3.5 rounded-xl transition">
+            Explore Properties <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-3 gap-6 mt-12 pt-8 border-t border-white/10 max-w-xl">
+          <div>
+            <p class="text-2xl sm:text-3xl font-bold text-gold-400">2</p>
+            <p class="text-xs sm:text-sm text-slate-300">Global Offices<br>(India & Dubai)</p>
+          </div>
+          <div>
+            <p class="text-2xl sm:text-3xl font-bold text-gold-400">100%</p>
+            <p class="text-xs sm:text-sm text-slate-300">Verified & Legal<br>Deals</p>
+          </div>
+          <div>
+            <p class="text-2xl sm:text-3xl font-bold text-gold-400">24/7</p>
+            <p class="text-xs sm:text-sm text-slate-300">Dedicated Client<br>Support</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-gold-600 text-xs font-bold uppercase tracking-widest">What We Offer</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mt-2">Our Real Estate Services</h2>
+        <p class="text-slate-600 mt-3">End-to-end consultancy for buyers, sellers, tenants, and global investors.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-gold-400 hover:shadow-lg transition">
+          <div class="w-12 h-12 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center text-xl mb-4">
+            <i class="fa-solid fa-house-chimney"></i>
+          </div>
+          <h3 class="font-bold text-lg text-navy-900 mb-2">Buy & Sell Homes</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">2/3/4 BHK builder floors, DDA flats, luxury apartments, and independent houses in Dwarka & NCR.</p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-gold-400 hover:shadow-lg transition">
+          <div class="w-12 h-12 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center text-xl mb-4">
+            <i class="fa-solid fa-building"></i>
+          </div>
+          <h3 class="font-bold text-lg text-navy-900 mb-2">Commercial Leasing</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">Offices, retail shops, showrooms, and pre-leased commercial assets at prime locations like Ramphal Chowk.</p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-gold-400 hover:shadow-lg transition">
+          <div class="w-12 h-12 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center text-xl mb-4">
+            <i class="fa-solid fa-city"></i>
+          </div>
+          <h3 class="font-bold text-lg text-navy-900 mb-2">Dubai Investments</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">Off-plan & ready luxury properties in Business Bay & prime Dubai zones with high ROI and Golden Visa guidance.</p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-gold-400 hover:shadow-lg transition">
+          <div class="w-12 h-12 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center text-xl mb-4">
+            <i class="fa-solid fa-file-signature"></i>
+          </div>
+          <h3 class="font-bold text-lg text-navy-900 mb-2">Legal & Loan Help</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">Complete registry, paper verification, agreement drafting, and home loan assistance for stress-free closing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Properties -->
+  <section id="properties" class="py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+        <div>
+          <span class="text-gold-600 text-xs font-bold uppercase tracking-widest">Featured Listings</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mt-2">Prime Properties</h2>
+        </div>
+        <div class="flex gap-2">
+          <button onclick="filterProps('all', this)" class="filter-btn px-4 py-2 rounded-lg text-sm font-semibold bg-navy-900 text-white">All</button>
+          <button onclick="filterProps('delhi', this)" class="filter-btn px-4 py-2 rounded-lg text-sm font-semibold bg-white border border-slate-300 text-slate-700 hover:bg-slate-100">Delhi</button>
+          <button onclick="filterProps('dubai', this)" class="filter-btn px-4 py-2 rounded-lg text-sm font-semibold bg-white border border-slate-300 text-slate-700 hover:bg-slate-100">Dubai</button>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Property 1 -->
+        <div class="prop-card delhi bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-200 hover:shadow-xl transition">
+          <div class="relative h-56">
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80" alt="Luxury Floor Dwarka" class="w-full h-full object-cover" />
+            <span class="absolute top-3 left-3 bg-navy-900/90 text-gold-400 text-xs font-semibold px-3 py-1 rounded-full">Delhi &bull; Sale</span>
+          </div>
+          <div class="p-6">
+            <h3 class="font-bold text-xl text-navy-900 mb-1">Luxury 3 BHK Builder Floor</h3>
+            <p class="text-sm text-slate-500 mb-4"><i class="fa-solid fa-location-dot text-gold-500 mr-1"></i> Dwarka Sector 7, New Delhi</p>
+            <div class="flex items-center justify-between text-sm text-slate-600 border-y border-slate-100 py-3 mb-4">
+              <span><i class="fa-solid fa-bed mr-1"></i> 3 Beds</span>
+              <span><i class="fa-solid fa-bath mr-1"></i> 3 Baths</span>
+              <span><i class="fa-solid fa-car mr-1"></i> Lift & Parking</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-navy-900">Price on Request</span>
+              <a href="https://wa.me/919599801767?text=Hi%2C%20I%20am%20interested%20in%20Luxury%203%20BHK%20Builder%20Floor%20in%20Dwarka%20Sector%207." target="_blank" class="inline-flex items-center gap-1.5 bg-emerald-500 hover:bg-emerald-600 text-white text-sm font-semibold px-4 py-2 rounded-lg transition">
+                <i class="fa-brands fa-whatsapp"></i> Enquire
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Property 2 -->
+        <div class="prop-card delhi bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-200 hover:shadow-xl transition">
+          <div class="relative h-56">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80" alt="Commercial Space Ramphal Chowk" class="w-full h-full object-cover" />
+            <span class="absolute top-3 left-3 bg-navy-900/90 text-gold-400 text-xs font-semibold px-3 py-1 rounded-full">Delhi &bull; Rent/Sale</span>
+          </div>
+          <div class="p-6">
+            <h3 class="font-bold text-xl text-navy-900 mb-1">Prime Commercial Office / Shop</h3>
+            <p class="text-sm text-slate-500 mb-4"><i class="fa-solid fa-location-dot text-gold-500 mr-1"></i> Ramphal Chowk, Dwarka Sec 7</p>
+            <div class="flex items-center justify-between text-sm text-slate-600 border-y border-slate-100 py-3 mb-4">
+              <span><i class="fa-solid fa-building mr-1"></i> Main Road</span>
+              <span><i class="fa-solid fa-users mr-1"></i> High Footfall</span>
+              <span><i class="fa-solid fa-check mr-1"></i> Ready</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-navy-900">Price on Request</span>
+              <a href="https://wa.me/919599801767?text=Hi%2C%20I%20am%20interested%20in%20Commercial%20Space%20at%20Ramphal%20Chowk%2C%20Dwarka." target="_blank" class="inline-flex items-center gap-1.5 bg-emerald-500 hover:bg-emerald-600 text-white text-sm font-semibold px-4 py-2 rounded-lg transition">
+                <i class="fa-brands fa-whatsapp"></i> Enquire
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Property 3 -->
+        <div class="prop-card dubai bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-200 hover:shadow-xl transition">
+          <div class="relative h-56">
+            <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=80" alt="Dubai Business Bay Apartment" class="w-full h-full object-cover" />
+            <span class="absolute top-3 left-3 bg-gold-500 text-navy-900 text-xs font-bold px-3 py-1 rounded-full">Dubai &bull; Investment</span>
+          </div>
+          <div class="p-6">
+            <h3 class="font-bold text-xl text-navy-900 mb-1">Luxury Waterfront Apartment</h3>
+            <p class="text-sm text-slate-500 mb-4"><i class="fa-solid fa-location-dot text-gold-500 mr-1"></i> Business Bay, Dubai, UAE</p>
+            <div class="flex items-center justify-between text-sm text-slate-600 border-y border-slate-100 py-3 mb-4">
+              <span><i class="fa-solid fa-chart-line mr-1"></i> High ROI</span>
+              <span><i class="fa-solid fa-water mr-1"></i> Canal View</span>
+              <span><i class="fa-solid fa-star mr-1"></i> Freehold</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-navy-900">Price on Request</span>
+              <a href="https://wa.me/919599801767?text=Hi%2C%20I%20am%20interested%20in%20Business%20Bay%20Dubai%20property%20investment." target="_blank" class="inline-flex items-center gap-1.5 bg-emerald-500 hover:bg-emerald-600 text-white text-sm font-semibold px-4 py-2 rounded-lg transition">
+                <i class="fa-brands fa-whatsapp"></i> Enquire
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Global Offices -->
+  <section id="offices" class="py-20 bg-navy-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-gold-400 text-xs font-bold uppercase tracking-widest">Visit Us</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-2">Our Office Locations</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <!-- India Office -->
+        <div class="bg-navy-800 border border-white/10 rounded-2xl p-8 hover:border-gold-400/50 transition">
+          <div class="flex items-center gap-3 mb-4">
+            <span class="text-2xl">🇮🇳</span>
+            <h3 class="font-serif text-2xl font-bold text-gold-400">New Delhi Office (India)</h3>
+          </div>
+          <p class="text-slate-300 leading-relaxed mb-6">
+            <strong>Kanha Property Gold Consultancy</strong><br />
+            Ramphal Chowk, Dwarka Sector 7,<br />
+            New Delhi, India
+          </p>
+          <div class="flex flex-wrap gap-3">
+            <a href="https://maps.google.com/?q=Ramphal+Chowk+Dwarka+Sector+7+New+Delhi" target="_blank" class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 px-4 py-2 rounded-lg text-sm font-medium transition">
+              <i class="fa-solid fa-map-location-dot text-gold-400"></i> Google Maps
+            </a>
+            <a href="tel:+919599801767" class="inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-600 text-navy-900 px-4 py-2 rounded-lg text-sm font-semibold transition">
+              <i class="fa-solid fa-phone"></i> +91 95998 01767
+            </a>
+          </div>
+        </div>
+
+        <!-- Dubai Office -->
+        <div class="bg-navy-800 border border-white/10 rounded-2xl p-8 hover:border-gold-400/50 transition">
+          <div class="flex items-center gap-3 mb-4">
+            <span class="text-2xl">🇦🇪</span>
+            <h3 class="font-serif text-2xl font-bold text-gold-400">Dubai Office (UAE)</h3>
+          </div>
+          <p class="text-slate-300 leading-relaxed mb-6">
+            <strong>Kanha Property Gold Consultancy</strong><br />
+            Al Manara Tower, 1657 - Business Bay,<br />
+            Dubai - United Arab Emirates
+          </p>
+          <div class="flex flex-wrap gap-3">
+            <a href="https://maps.google.com/?q=Al+Manara+Tower+Business+Bay+Dubai" target="_blank" class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 px-4 py-2 rounded-lg text-sm font-medium transition">
+              <i class="fa-solid fa-map-location-dot text-gold-400"></i> Google Maps
+            </a>
+            <a href="https://wa.me/919599801767?text=Hello%2C%20I%20want%20to%20connect%20with%20your%20Dubai%20office%20(Al%20Manara%20Tower%2C%201657)." target="_blank" class="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white px-4 py-2 rounded-lg text-sm font-semibold transition">
+              <i class="fa-brands fa-whatsapp"></i> WhatsApp Dubai Desk
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form Section -->
+  <section id="contact" class="py-20 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-slate-50 border border-slate-200 rounded-3xl p-8 sm:p-12 shadow-sm">
+        <div class="text-center mb-8">
+          <span class="text-gold-600 text-xs font-bold uppercase tracking-widest">Get In Touch</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mt-2">Book a Free Consultation</h2>
+          <p class="text-slate-600 mt-2">Fill in your requirement below and it will open directly on our WhatsApp.</p>
+        </div>
+
+        <form id="enquiryForm" class="space-y-5">
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label class="block text-sm font-semibold text-navy-900 mb-1.5">Your Name *</label>
+              <input type="text" id="custName" required placeholder="Enter your full name" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-gold-500 bg-white" />
+            </div>
+            <div>
+              <label class="block text-sm font-semibold text-navy-900 mb-1.5">Phone Number *</label>
+              <input type="tel" id="custPhone" required placeholder="+91 98XXXXXXXX" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-gold-500 bg-white" />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label class="block text-sm font-semibold text-navy-900 mb-1.5">Preferred Location</label>
+              <select id="custLocation" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-gold-500 bg-white">
+                <option value="Dwarka / New Delhi">Dwarka / New Delhi (India)</option>
+                <option value="Business Bay / Dubai">Business Bay / Dubai (UAE)</option>
+                <option value="Both / General Enquiry">Both / General Enquiry</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-sm font-semibold text-navy-900 mb-1.5">Looking For</label>
+              <select id="custType" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-gold-500 bg-white">
+                <option value="Buy Property">Buy Property</option>
+                <option value="Rent / Lease">Rent / Lease</option>
+                <option value="Sell Property">Sell Property</option>
+                <option value="Investment Advice">Investment Advice</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold text-navy-900 mb-1.5">Message / Requirement</label>
+            <textarea id="custMsg" rows="3" placeholder="Example: Looking for 3 BHK flat in Dwarka Sector 7 or office in Dubai..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-gold-500 bg-white"></textarea>
+          </div>
+
+          <button type="submit" class="w-full bg-emerald-500 hover:bg-emerald-600 text-white font-bold py-3.5 rounded-xl text-base transition shadow-md flex items-center justify-center gap-2">
+            <i class="fa-brands fa-whatsapp text-xl"></i> Send Enquiry on WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-navy-900 text-slate-400 py-10 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4 text-sm">
+      <div class="text-center md:text-left">
+        <p class="text-white font-serif font-bold text-lg">Kanha Property Gold Consultancy</p>
+        <p>Ramphal Chowk, Dwarka Sec 7, New Delhi &bull; Al Manara Tower, 1657 - Business Bay, Dubai - UAE</p>
+      </div>
+      <div class="text-center md:text-right">
+        <p>Direct Call / WhatsApp: <a href="tel:+919599801767" class="text-gold-400 font-semibold">+91 95998 01767</a></p>
+        <p class="text-xs mt-1">&copy; 2026 Kanha Property Gold Consultancy. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/919599801767?text=Hello%20Kanha%20Property%20Gold%20Consultancy!" target="_blank" aria-label="Chat on WhatsApp" class="fixed bottom-6 right-6 z-50 w-14 h-14 bg-emerald-500 hover:bg-emerald-600 text-white rounded-full flex items-center justify-center text-3xl shadow-2xl transition hover:scale-110">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- Scripts -->
+  <script>
+    // Mobile Menu Toggle
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Property Filter
+    function filterProps(city, clickedBtn) {
+      const cards = document.querySelectorAll('.prop-card');
+      const btns = document.querySelectorAll('.filter-btn');
+      btns.forEach(b => {
+        b.classList.remove('bg-navy-900', 'text-white');
+        b.classList.add('bg-white', 'border', 'border-slate-300', 'text-slate-700');
+      });
+      clickedBtn.classList.remove('bg-white', 'border', 'border-slate-300', 'text-slate-700');
+      clickedBtn.classList.add('bg-navy-900', 'text-white');
+
+      cards.forEach(card => {
+        if (city === 'all' || card.classList.contains(city)) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    // WhatsApp Form Submission
+    document.getElementById('enquiryForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('custName').value;
+      const phone = document.getElementById('custPhone').value;
+      const loc = document.getElementById('custLocation').value;
+      const type = document.getElementById('custType').value;
+      const msg = document.getElementById('custMsg').value || 'Please call me back.';
+
+      const text = `Hello Kanha Property Gold Consultancy,%0A%0A*Name:* ${encodeURIComponent(name)}%0A*Phone:* ${encodeURIComponent(phone)}%0A*Location:* ${encodeURIComponent(loc)}%0A*Requirement:* ${encodeURIComponent(type)}%0A*Message:* ${encodeURIComponent(msg)}`;
+      window.open(`https://wa.me/919599801767?text=${text}`, '_blank');
+    });
+  </script>
+</body>
+</html>
